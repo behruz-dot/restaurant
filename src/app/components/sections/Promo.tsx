@@ -28,17 +28,17 @@ export function Promo() {
             </motion.div>
 
             <h2 className="text-3xl md:text-5xl font-bold text-white mb-4">
-              Maxsus Taklif!
+              Bugungi Maxsus Taklif!
             </h2>
             <p className="text-xl md:text-2xl text-white/90 mb-8">
-              2 ta burger olsangiz — <span className="font-bold">Cola bepul!</span>
+              2 ta burger olsangiz — <span className="font-bold">Sovg'a sifatida Cola!</span>
             </p>
-            <p className="text-white/80 mb-8">
-              Ushbu taklifdan foydalanish uchun buyurtma berishda "PROMO2024" kodini kiriting
+            <p className="text-white/80 mb-8 max-w-2xl mx-auto italic">
+              "Mazali taomlar nafaqat qorinni to'ydiradi, balki ko'ngilga iliqlik va yuzga tabassum ulashadi. Biz bilan har bir lahzangiz yanada totli bo'lsin!"
             </p>
 
             <Button
-              onClick={() => window.open('https://t.me/your_username', '_blank')}
+              onClick={() => window.open('https://t.me/behruz_dot?text=Salom%2C%20men%20maxsus%20taklifdan%20foydalanib%20buyurtma%20bermoqchiman!', '_blank')}
               size="lg"
               className="bg-white text-[#FF7A00] hover:bg-white/90 px-8 py-6 text-lg rounded-xl shadow-xl group"
             >

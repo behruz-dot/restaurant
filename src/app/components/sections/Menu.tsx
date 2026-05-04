@@ -3,7 +3,7 @@ import { motion } from 'motion/react';
 import { ShoppingCart } from 'lucide-react';
 import { Button } from '../ui/button';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '../ui/tabs';
-import { ImageWithFallback } from '../figma/ImageWithFallback';
+import { ImageWithFallback } from '../shared/ImageWithFallback';
 
 const menuItems = {
   fastfood: [
@@ -153,7 +153,7 @@ export function Menu() {
                       <div className="flex items-center justify-between">
                         <span className="text-2xl font-bold text-[#FF7A00]">{item.price} so'm</span>
                         <Button
-                          onClick={() => window.open('https://t.me/your_username', '_blank')}
+                          onClick={() => window.open(`https://t.me/behruz_dot?text=Salom%20men%20${encodeURIComponent(item.name)}%20buyurtma%20bermoqchiman`, '_blank')}
                           size="sm"
                           className="bg-[#FF7A00] hover:bg-[#FF7A00]/90 rounded-xl"
                         >

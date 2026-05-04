@@ -1,5 +1,6 @@
 import { motion } from 'motion/react';
 import { Facebook, Instagram, Send } from 'lucide-react';
+import logo from '../../../imports/icons8-restaurant-64.png';
 
 export function Footer() {
   return (
@@ -7,9 +8,12 @@ export function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
           <div>
-            <h3 className="text-2xl font-bold text-white mb-4">
-              <span className="text-[#FF7A00]">Mazali</span>Taom
-            </h3>
+            <div className="flex items-center gap-2 mb-4">
+              <img src={logo} alt="Logo" className="w-10 h-10 object-contain" />
+              <h3 className="text-2xl font-bold text-white">
+                <span className="text-[#FF7A00]">Mazali</span>Taom
+              </h3>
+            </div>
             <p className="text-gray-400">
               Eng mazali va sifatli taomlar Toshkentda
             </p>
@@ -59,7 +63,7 @@ export function Footer() {
             <div className="flex gap-3">
               <motion.a
                 whileHover={{ scale: 1.1, y: -2 }}
-                href="https://t.me/your_username"
+                href="https://t.me/behruz_dot"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="bg-white/10 hover:bg-[#FF7A00] w-10 h-10 rounded-lg flex items-center justify-center transition-colors"
@@ -68,7 +72,7 @@ export function Footer() {
               </motion.a>
               <motion.a
                 whileHover={{ scale: 1.1, y: -2 }}
-                href="https://instagram.com/your_username"
+                href="https://instagram.com/dyrroth.n1"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="bg-white/10 hover:bg-[#FF7A00] w-10 h-10 rounded-lg flex items-center justify-center transition-colors"

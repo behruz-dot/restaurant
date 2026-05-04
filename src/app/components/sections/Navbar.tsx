@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react';
 import { motion } from 'motion/react';
 import { Menu, X } from 'lucide-react';
 import { Button } from '../ui/button';
+import logo from '../../../imports/icons8-restaurant-64.png';
 
 export function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -37,9 +38,13 @@ export function Navbar() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ delay: 0.2 }}
-            className="text-2xl font-bold text-white"
+            className="flex items-center gap-2 text-2xl font-bold text-white cursor-pointer"
+            onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
           >
-            <span className="text-[#FF7A00]">Mazali</span>Taom
+            <img src={logo} alt="Logo" className="w-10 h-10 object-contain" />
+            <span className="hidden sm:inline">
+              <span className="text-[#FF7A00]">Mazali</span>Taom
+            </span>
           </motion.div>
 
           <div className="hidden md:flex items-center space-x-8">
@@ -62,7 +67,7 @@ export function Navbar() {
               Aloqa
             </button>
             <Button
-              onClick={() => window.open('https://t.me/your_username', '_blank')}
+              onClick={() => window.open('https://t.me/behruz_dot?text=Salom%20men%20buyurtma%20bermoqchiman' , '_blank')}
               className="bg-[#FF7A00] hover:bg-[#FF7A00]/90 text-white px-6 py-2 rounded-xl"
             >
               Buyurtma

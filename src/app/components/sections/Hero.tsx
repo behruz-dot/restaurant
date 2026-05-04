@@ -1,7 +1,7 @@
 import { motion } from 'motion/react';
 import { MapPin, Clock } from 'lucide-react';
 import { Button } from '../ui/button';
-import { ImageWithFallback } from '../figma/ImageWithFallback';
+import { ImageWithFallback } from '../shared/ImageWithFallback';
 
 export function Hero() {
   return (
@@ -54,7 +54,7 @@ export function Hero() {
           className="flex flex-col sm:flex-row items-center justify-center gap-4"
         >
           <Button
-            onClick={() => window.open('https://t.me/your_username', '_blank')}
+            onClick={() => window.open('https://t.me/behruz_dot?text=Salom%20men%20buyurtma%20bermoqchiman', '_blank')}
             className="bg-[#FF7A00] hover:bg-[#FF7A00]/90 text-white px-8 py-6 text-lg rounded-xl shadow-lg shadow-[#FF7A00]/30 hover:shadow-[#FF7A00]/50 transition-all"
           >
             Buyurtma berish
